@@ -19,6 +19,10 @@ PORT:=/dev/$(PORTNAME)
 #if we want to verify the bossac upload, define this to -v
 VERIFY:= -v
 ```
+>VERIFY option determines which bossac flashes .bin file with verification or not. 
+>>-v: verification on
+
+>>_blank_: verification off
 
 ##3. Screen
 ```bash
