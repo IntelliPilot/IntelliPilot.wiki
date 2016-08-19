@@ -30,7 +30,7 @@ $make screen
 ```
 or
 you can use your own screen utility.
->Edit baudrate on bottom of the Makefile.
+>Edit baudrate on the bottom of the Makefile.
 
 >```make
 #to view the serial port with screen.
